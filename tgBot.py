@@ -3,7 +3,7 @@ import random
 import json
 import os
 
-bot = telebot.TeleBot('8519897125:AAF47hxHYYQAlEySD4RaTGK3jOkqCuNRG_0')
+bot = telebot.TeleBot('TOKEN')
 
 users = {}
 
